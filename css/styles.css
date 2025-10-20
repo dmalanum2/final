@@ -492,6 +492,7 @@ main {
     border-radius: 8px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
+/* Tablet Devices - Medium Screens */
 @media (max-width: 1000px) {
     main {
         flex-direction: column;
@@ -613,5 +614,164 @@ main {
         font-size: 20px;
         bottom: 20px;
         right: 20px;
+    }
+}
+/* Mobile Devices - Small Screens */
+@media (max-width: 600px) {
+    .top-bar {
+        flex-direction: column;
+        padding: 12px 16px;
+        align-items: flex-start;
+    }
+    .logo-image img {
+        width: 9em;
+    }
+    .header-bricks {
+        display: none;
+    }
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0 8px;
+    }
+    .nav-menu a {
+        margin: 8px 12px;
+        font-size: 1em;
+    }
+    .search-box {
+        margin: 8px auto 0;
+        width: 100%;
+        max-width: 300px;
+    }
+    .search-input {
+        flex: 1;
+        min-width: 0;
+    }
+    .intro-desc {
+        font-size: 1.2em;
+    }
+    .cycle-slideshow {
+        width: 100%;
+        height: 250px;
+    }
+    .highlight-box {
+        padding: 16px;
+    }
+    .tip-title, .section-title {
+        font-size: 1.5em;
+    }
+    .games-scroll {
+        gap: 12px;
+    }
+    .game-card {
+        flex: 0 0 150px;
+    }
+    .game-card h3 {
+        font-size: 0.95em;
+        margin: 10px 12px 6px 12px;
+    }
+    .theme-grid {
+        grid-template-columns: 1fr;
+    }
+    .text-content h1 {
+        font-size: 1.5em;
+    }
+    .text-content p {
+        font-size: 0.95em;
+    }
+}
+/* Large Desktops */
+@media (min-width: 1400px) {
+    .top-bar {
+        padding: 12px 80px 0 80px;
+    }
+    .logo-image img {
+        width: 14em;
+    }
+    .header-bricks img {
+        width: 500px;
+        height: 120px;
+    }
+    .nav-menu {
+        padding: 0 80px;
+    }
+    .nav-menu a {
+        margin: 0 24px;
+        font-size: 1.2em;
+    }
+    main {
+        padding: 64px 120px 0 120px;
+    }
+    .intro-box {
+        max-width: 500px;
+    }
+    .intro-desc {
+        font-size: 1.7em;
+    }
+    .intro-links h3 {
+        font-size: 1.6em;
+    }
+    .intro-links a {
+        font-size: 1.2em;
+    }
+    .cycle-slideshow {
+        width: 700px;
+        height: 467px;
+    }
+    .home-highlights {
+        padding: 64px 120px;
+    }
+    .highlight-container {
+        gap: 32px;
+    }
+    .highlight-box {
+        padding: 32px;
+    }
+    .highlight-box h3 {
+        font-size: 1.7em;
+    }
+    .highlight-box p {
+        font-size: 1.1em;
+    }
+    .content-page, .themes-page, .community-page, .games-page, .tips-page {
+        padding: 48px 120px;
+    }
+    .content-section {
+        gap: 64px;
+        padding: 48px;
+    }
+    .text-content h1 {
+        font-size: 2.5em;
+    }
+    .text-content p {
+        font-size: 1.2em;
+    }
+    .image-content img {
+        max-width: 600px;
+    }
+    .category-title, .games-category-title {
+        font-size: 2.3em;
+    }
+    .theme-grid {
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+        gap: 32px;
+    }
+    .theme-card h3 {
+        font-size: 1.5em;
+    }
+    .theme-card p {
+        font-size: 1.05em;
+    }
+    .section-title, .tip-title {
+        font-size: 2.5em;
+    }
+    .tip-text p, .definition-item {
+        font-size: 1.15em;
+    }
+    .game-card {
+        flex: 0 0 260px;
+    }
+    .game-card h3 {
+        font-size: 1.2em;
     }
 }
