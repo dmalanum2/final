@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>LEGOpedia - All Things LEGO</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js"></script>
+    <script src="https://malsup.github.io/jquery.cycle2.js"></script>
+</head>
+
+<body>
+    <div class="top-bar">
+        <div class="logo-area">
+            <div class="logo-image"><a href="index.html"><img src="images/LegoPedia logo.png" alt="LEGO Pedia logo"></a></div>
+            <div class="logo-subtitle">All Things LEGO</div>
+        </div>
+        <div class="header-bricks">
+            <img src="images/AdobeStock_477362165_Editorial_Use_Only.jpeg" alt="LEGO bricks">
+        </div>
+        <div class="search-box">
+            <input class="search-input" type="text" placeholder="Search" />
+            <button class="search-btn">Search</button>
+        </div>
+    </div>
+    <nav>
+        <div class="nav-menu">
+            <a href="company_history.html">Company History</a>
+            <a href="lego_themes.html">LEGO Themes</a>
+            <a href="community.html">Community</a>
+            <a href="lego_games.html">Games</a>
+            <a href="tips.html">Tips</a>
+        </div>
+    </nav>
+    <main class="games-page">
+        <section class="games-category">
+            <h2 class="games-category-title">LEGO Superheroes</h2>
+            <div class="games-scroll">
+                <div class="game-card">
+                    <img src="images/Games/Superheroes/Superheroes1.avif" alt="LEGO Marvel Super Heroes">
+                    <h3>LEGO Marvel Super Heroes</h3>
+                </div>
+                <div class="game-card">
+                    <img src="images/Games/Superheroes/Superheroes2.avif" alt="LEGO Marvel Super Heroes 2">
+                    <h3>LEGO Marvel Super Heroes 2</h3>
+                </div>
+                <div class="game-card">
+                    <img src="images/Games/Superheroes/Superheroes3.webp" alt="LEGO Marvel's Avengers">
+                    <h3>LEGO Marvel's Avengers</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="games-category">
+            <h2 class="games-category-title">LEGO Star Wars</h2>
+            <div class="games-scroll">
+                <div class="game-card">
+                    <img src="images/Games/Star Wars/Star Wars1.avif" alt="LEGO Star Wars">
+                    <h3>LEGO Star Wars: The Video Game</h3>
+                </div>
+                <div class="game-card">
+                    <img src="images/Games/Star Wars/Star Wars2.jpeg" alt="LEGO Star Wars III">
+                    <h3>LEGO Star Wars II: The Original Trilogy</h3>
+                </div>
+                <div class="game-card">
+                    <img src="images/Games/Star Wars/Star Wars3.jpg" alt="LEGO Star Wars Complete Saga">
+                    <h3>LEGO Star Wars: The Complete Saga</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="games-category">
+            <h2 class="games-category-title">Original IPs</h2>
+            <div class="games-scroll">
+                <div class="game-card">
+                    <img src="images/Games/OG/2k Drive.jpg" alt="LEGO 2k Drive">
+                    <h3>LEGO 2k Drive</h3>
+                </div>
+                <div class="game-card">
+                    <img src="images/Games/OG/City Undercover.jpg" alt="LEGO City Undercover">
+                    <h3>LEGO City Undercover</h3>
+                </div>
+                <div class="game-card">
+                    <img src="images/Games/OG/Worlds.jpg" alt="LEGO Worlds">
+                    <h3>LEGO Worlds</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="games-category">
+            <h2 class="games-category-title">Other Licensed Games</h2>
+            <div class="games-scroll">
+                <div class="game-card">
+                    <img src="images/Games/Licensed Ips/Indiana Jones.jpeg" alt="LEGO Indiana Jones">
+                    <h3>LEGO Indiana Jones</h3>
+                </div>
+                <div class="game-card">
+                    <img src="images/Games/Licensed Ips/Harry Potter.avif" alt="LEGO Harry Potter">
+                    <h3>LEGO Harry Potter</h3>
+                </div>
+                <div class="game-card">
+                    <img src="images/Games/Licensed Ips/Incredibles.jpg" alt="LEGO Incredibles">
+                    <h3>LEGO Incredibles</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+    <button id="scrollToTop" class="scroll-top-btn" title="Back to top">↑</button>
+    <script>
+        // Scroll to top functionality
+        const scrollBtn = document.getElementById('scrollToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollBtn.classList.add('visible');
+            } else {
+                scrollBtn.classList.remove('visible');
+            }
+        });
+        
+        scrollBtn.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>LEGOpedia - All Things LEGO</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js"></script>
+    <script src="https://malsup.github.io/jquery.cycle2.js"></script>
+</head>
+
+<body>
+    <div class="top-bar">
+        <div class="logo-area">
+            <div class="logo-image"><a href="index.html"><img src="images/LegoPedia logo.png" alt="LEGO Pedia logo"></a></div>
+            <div class="logo-subtitle">All Things LEGO</div>
+        </div>
+        <div class="header-bricks">
+            <img src="images/AdobeStock_477362165_Editorial_Use_Only.jpeg" alt="LEGO bricks">
+        </div>
+        <div class="search-box">
+            <input class="search-input" type="text" placeholder="Search" />
+            <button class="search-btn">Search</button>
+        </div>
+    </div>
+    <nav>
+        <div class="nav-menu">
+            <a href="company_history.html">Company History</a>
+            <a href="lego_themes.html">LEGO Themes</a>
+            <a href="community.html">Community</a>
+            <a href="lego_games.html">Games</a>
+            <a href="tips.html">Tips</a>
+        </div>
+    </nav>
+    <main>
+        <section class="intro-box">
+            <div class="intro-desc">
+                Learn about the world-wide popular toy company and become part of the LEGO family!
+            </div>
+            <div class="intro-links">
+                <h3>What's Inside</h3>
+                <ul>
+                    <li><a href="company_history.html">📖 Discover LEGO's journey from 1932 to today</a></li>
+                    <li><a href="lego_themes.html">🎨 Browse 100+ themes from City to Star Wars</a></li>
+                    <li><a href="community.html">👥 Join a global community of builders</a></li>
+                    <li><a href="lego_games.html">🎮 Play through decades of LEGO video games</a></li>
+                    <li><a href="tips.html">🔧 Master advanced building techniques</a></li>
+                </ul>
+            </div>
+        </section>
+        <section class="media-box">
+            <div class="cycle-slideshow">
+                <img src="images/Homepage/01.jpg" data-cycle-hash="pg1">
+                <img src="images/Homepage/02.jpg" data-cycle-hash="pg2">
+                <img src="images/Homepage/03.jpg" data-cycle-hash="pg3">
+                <img src="images/Homepage/04.jpg" data-cycle-hash="pg4">
+                <img src="images/Homepage/05.jpg" data-cycle-hash="pg5">
+                <img src="images/Homepage/06.jpg" data-cycle-hash="pg6">
+                <img src="images/Homepage/07.png" data-cycle-hash="pg7">
+                <img src="images/Homepage/08.jpg" data-cycle-hash="pg8">
+                <img src="images/Homepage/09.jpg" data-cycle-hash="pg9">
+                <img src="images/Homepage/10.webp" data-cycle-hash="pg10">
+                <img src="images/Homepage/11.avif" data-cycle-hash="pg11">
+                <img src="images/Homepage/12.webp" data-cycle-hash="pg12">
+                <img src="images/Homepage/13.webp" data-cycle-hash="pg13">
+                <img src="images/Homepage/14.webp" data-cycle-hash="pg14">
+                <img src="images/Homepage/15.webp" data-cycle-hash="pg15">
+                <img src="images/Homepage/16.webp" data-cycle-hash="pg16">
+                <img src="images/Homepage/17.webp" data-cycle-hash="pg17">
+                <img src="images/Homepage/18.webp" data-cycle-hash="pg18">
+            </div>
+        </section>
+    </main>
+    <section class="home-highlights">
+        <div class="highlight-container">
+            <a href="company_history.html" class="highlight-box">
+                <h3>Company History</h3>
+                <p>From a fiery beginning to LEGOLAND parks and Star Wars partnerships—explore 90+ years of innovation.</p>
+            </a>
+            <a href="lego_themes.html" class="highlight-box">
+                <h3>LEGO Themes</h3>
+                <p>Current hits, retired classics, licensed favorites, and special collections for every builder.</p>
+            </a>
+            <a href="community.html" class="highlight-box">
+                <h3>Community</h3>
+                <p>Learn the lingo, meet influencers, find conventions, and connect with AFOLs worldwide.</p>
+            </a>
+            <a href="lego_games.html" class="highlight-box">
+                <h3>Games</h3>
+                <p>From LEGO Island to Skywalker Saga—dive into the epic world of LEGO video games.</p>
+            </a>
+            <a href="tips.html" class="highlight-box">
+                <h3>Building Tips</h3>
+                <p>Learn SNOT techniques, create angled walls, build round shapes, and strengthen your MOCs.</p>
+            </a>
+        </div>
+    </section>
+    <button id="scrollToTop" class="scroll-top-btn" title="Back to top">↑</button>
+    <script>
+        // Scroll to top functionality
+        const scrollBtn = document.getElementById('scrollToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollBtn.classList.add('visible');
+            } else {
+                scrollBtn.classList.remove('visible');
+            }
+        });
+        
+        scrollBtn.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+
+</html>
